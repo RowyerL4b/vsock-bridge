@@ -1,5 +1,5 @@
 // vsock-bridge
-// Copyright (c) 2026 Rowyer L4b (https://github.com)
+// Copyright (c) 2026 Rowyer L4b (https://github.com/RowyerL4b)
 // Licensed under the MIT License
 
 const std = @import("std");
