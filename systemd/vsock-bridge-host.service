@@ -1,0 +1,21 @@
+[Unit]
+Description=AF_VSOCK to Local TCP Bridge (Hypervisor Host)
+After=network.target libvirtd.service
+Wants=libvirtd.service
+
+[Service]
+Type=simple
+ExecStartPre=-/sbin/modprobe vhost_vsock
+ExecStart=/usr/local/bin/vsock-bridge-host
+Restart=always
+RestartSec=2
+
+User=nobody
+Group=nogroup
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+
+[Install]
+WantedBy=multi-user.target

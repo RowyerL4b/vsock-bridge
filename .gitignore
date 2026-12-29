@@ -1,0 +1,18 @@
+# Zig build artifacts & cache
+.zig-cache/
+zig-cache/
+zig-out/
+
+# Standalone compiled binaries (if built manually with zig build-exe)
+vsock-bridge-host
+vsock-bridge-guest
+*.o
+*.a
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*~
